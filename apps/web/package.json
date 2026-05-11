@@ -79,7 +79,7 @@
     "immer": "^11.1.4",
     "lucide-react": "catalog:",
     "pdfjs-dist": "^5.7.284",
-    "posthog-js": "^1.372.6",
+    "posthog-js": "^1.372.9",
     "prosemirror-view": "^1.41.8",
     "react": "catalog:react19",
     "react-dom": "catalog:react19",
