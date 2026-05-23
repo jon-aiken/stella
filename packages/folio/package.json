@@ -39,7 +39,7 @@
     "prosemirror-dropcursor": "^1.8.2",
     "prosemirror-history": "^1.5.0",
     "prosemirror-keymap": "^1.2.3",
-    "prosemirror-model": "^1.25.4",
+    "prosemirror-model": "^1.25.6",
     "prosemirror-state": "^1.4.4",
     "prosemirror-tables": "^1.8.5",
     "prosemirror-transform": "^1.12.0",
@@ -47,7 +47,7 @@
     "utif2": "^4.1.0"
   },
   "devDependencies": {
-    "@playwright/test": "^1.59.1",
+    "@playwright/test": "^1.60.0",
     "fast-check": "catalog:",
     "typescript": "catalog:"
   },
