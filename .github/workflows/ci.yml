@@ -105,7 +105,7 @@ jobs:
 
       - name: Turbo remote cache
         if: steps.changed-files.outputs.package_checks_required == 'true'
-        uses: rharkor/caching-for-turbo@56219402aacc0d06b650d898c222996dbc1191ec # v2.3.14
+        uses: rharkor/caching-for-turbo@5d14fba18e450c09393333cfd4242e8b3cb455a6 # v2.4.2
 
       - name: Install dependencies
         if: steps.changed-files.outputs.package_checks_required == 'true'
