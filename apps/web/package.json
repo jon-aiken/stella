@@ -19,7 +19,7 @@
     "test": "bun test"
   },
   "dependencies": {
-    "@ai-sdk/react": "3.0.176",
+    "@ai-sdk/react": "3.0.195",
     "@atlaskit/pragmatic-drag-and-drop": "^1.8.1",
     "@atlaskit/pragmatic-drag-and-drop-auto-scroll": "^2.1.5",
     "@atlaskit/pragmatic-drag-and-drop-hitbox": "^1.1.0",
@@ -28,7 +28,7 @@
     "@elysiajs/eden": "^1.4.9",
     "@libpdf/core": "catalog:",
     "@posthog/react": "^1.9.0",
-    "@pydantic/genai-prices": "^0.0.56",
+    "@pydantic/genai-prices": "^0.0.62",
     "@stll/anonymize-data": "catalog:",
     "@stll/anonymize-wasm": "catalog:",
     "@stll/api": "workspace:*",
@@ -46,8 +46,8 @@
     "@tanstack/react-devtools": "^0.10.2",
     "@tanstack/react-form": "^1.29.1",
     "@tanstack/react-hotkeys": "^0.10.0",
-    "@tanstack/react-query": "^5.100.9",
-    "@tanstack/react-query-devtools": "^5.100.9",
+    "@tanstack/react-query": "^5.100.14",
+    "@tanstack/react-query-devtools": "^5.100.14",
     "@tanstack/react-router": "^1.169.1",
     "@tanstack/react-router-devtools": "^1.166.13",
     "@tanstack/react-router-ssr-query": "^1.166.12",
@@ -76,9 +76,9 @@
     "cobe": "^2.0.1",
     "diff": "catalog:",
     "idb": "^8.0.3",
-    "immer": "^11.1.4",
+    "immer": "^11.1.8",
     "lucide-react": "catalog:",
-    "pdfjs-dist": "^5.7.284",
+    "pdfjs-dist": "^6.0.227",
     "posthog-js": "^1.372.6",
     "prosemirror-view": "^1.41.8",
     "react": "catalog:react19",
@@ -89,10 +89,10 @@
     "uuid": "^14.0.0",
     "valibot": "catalog:",
     "vite": "catalog:",
-    "zustand": "^5.0.11"
+    "zustand": "^5.0.14"
   },
   "devDependencies": {
-    "@babel/core": "^7.29.0",
+    "@babel/core": "^7.29.7",
     "@rolldown/plugin-babel": "^0.2.2",
     "@stll/typescript-config": "workspace:*",
     "@tailwindcss/vite": "catalog:",
@@ -103,7 +103,7 @@
     "@vitejs/plugin-react": "catalog:",
     "babel-plugin-react-compiler": "^1.0.0",
     "elysia": "catalog:",
-    "react-grab": "0.1.32",
+    "react-grab": "0.1.44",
     "rollup-plugin-visualizer": "^7.0.1",
     "typescript": "catalog:"
   }
