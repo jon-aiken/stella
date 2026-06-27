@@ -13,7 +13,7 @@
     "format": "echo 'no formatter configured'"
   },
   "dependencies": {
-    "@astrojs/starlight": "^0.38.4",
+    "@astrojs/starlight": "^0.40.0",
     "astro": "^6.2.1"
   },
   "devDependencies": {
