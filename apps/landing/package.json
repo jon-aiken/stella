@@ -14,17 +14,17 @@
     "format": "echo 'no formatter configured'"
   },
   "dependencies": {
-    "@astrojs/react": "^5.0.4",
-    "@astrojs/sitemap": "^3.7.2",
+    "@astrojs/react": "^6.0.2",
+    "@astrojs/sitemap": "^3.7.3",
     "@stll/ui": "workspace:*",
     "@tailwindcss/postcss": "catalog:",
-    "astro": "^6.2.1",
+    "astro": "^7.1.6",
     "react": "catalog:react19",
     "react-dom": "catalog:react19",
     "tailwindcss": "catalog:"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.9",
+    "@astrojs/check": "^0.9.10",
     "@resvg/resvg-js": "^2.6.2",
     "@types/react": "catalog:react19",
     "@types/react-dom": "catalog:react19",
